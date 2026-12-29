@@ -97,7 +97,7 @@ export function Footer() {
 
         <div className="footer-bottom">
           <p className="footer-copy">
-            &copy; {year} Conifore LLC. All rights reserved.
+            &copy; {year} Conifore LLC. All rights reserved. v{import.meta.env.VITE_APP_VERSION || 'dev'}
           </p>
           <div className="footer-legal-links">
             <NavLink to="/privacy" className="footer-legal-link">Privacy Policy</NavLink>
